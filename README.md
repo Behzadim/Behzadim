@@ -25,7 +25,7 @@ Building modern web applications with clean code and thoughtful design.
 
 ### Current Focus
 - Building modern web applications
-- Improving React and Next.js skills
+- Improving React and Node.js skills
 - Developing personal and collaborative projects
 
 ### Featured Projects
