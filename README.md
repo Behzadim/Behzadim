@@ -9,8 +9,12 @@ Building modern web applications with clean code and thoughtful design.
 - Focused on building real-world projects
 - Always learning and improving
 
+### 🛠️ Tech Stack
 
-### Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,git,github,vscode" />
+</p>
+
 
 **Frontend**
 - HTML
