@@ -29,19 +29,6 @@ Building modern web applications with clean code and thoughtful design.
 </p>
 
 
-**Frontend**
-- HTML
-- CSS
-- JavaScript
-- React
-
-**Backend**
-- Node.js
-
-**Tools**
-- Git
-- GitHub
-- VS Code
 
 
 ### Current Focus
