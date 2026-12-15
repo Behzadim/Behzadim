@@ -9,6 +9,7 @@ Building modern web applications with clean code and thoughtful design.
 - Focused on building real-world projects
 - Always learning and improving
 
+
 ### Tech Stack
 
 **Frontend**
@@ -16,12 +17,15 @@ Building modern web applications with clean code and thoughtful design.
 - CSS
 - JavaScript
 - React
+
+**Backend**
 - Node.js
 
 **Tools**
 - Git
 - GitHub
 - VS Code
+
 
 ### Current Focus
 - Building modern web applications
