@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**Behzadim/Behzadim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# M.Beh | Full-Stack Developer
 
-Here are some ideas to get you started:
+Building modern web applications with clean code and thoughtful design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Full-Stack Web Developer
+- Interested in modern web technologies
+- Focused on building real-world projects
+- Always learning and improving
+
+### Tech Stack
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+- React
+- Next.js
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+### Current Focus
+- Building modern web applications
+- Improving React and Next.js skills
+- Developing personal and collaborative projects
+
+### Featured Projects
+- [Rostam Game](https://github.com/Behzadim/rostam-game)
+
+---
+
+*Always learning. Always building.*
