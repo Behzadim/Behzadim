@@ -16,7 +16,7 @@ Building modern web applications with clean code and thoughtful design.
 - CSS
 - JavaScript
 - React
-- Next.js
+- Node.js
 
 **Tools**
 - Git
