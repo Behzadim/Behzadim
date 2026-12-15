@@ -15,6 +15,19 @@ Building modern web applications with clean code and thoughtful design.
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,git,github,vscode" />
 </p>
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Behzadim&show_icons=true&theme=github_dark&hide_border=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Behzadim&layout=compact&theme=github_dark&hide_border=true"
+    height="165"
+  />
+</p>
+
 
 **Frontend**
 - HTML
